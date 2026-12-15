@@ -1,0 +1,6 @@
+{
+  "name": "TERRA NOVA",
+  "description": "Realistic real-world geospatial digital twin platform powered by a unified Three.js & React Three Fiber engine with satellite imagery, terrain elevation, OSM/GeoJSON, GLTF/GLB, optional Google Map Tiles, and hand gesture control.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
